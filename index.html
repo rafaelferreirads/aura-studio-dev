@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Aura — Arquitetura e Design de Interiores Premium</title>
+    <meta name="description" content="Studio Aura: Design de interiores de luxo para São Paulo. Curatorship, Criação e Concretização de espaços exclusivos.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="src/css/styles.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navigation" id="navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-mark">◆</span>
+                <span class="logo-text">Studio Aura</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#work" class="nav-link">Portfólio</a></li>
+                <li><a href="#process" class="nav-link">Processo</a></li>
+                <li><a href="#about" class="nav-link">Sobre</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero" id="hero">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="src/assets/interior-dark-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Curated Spaces for<br>Discerning Souls
+                </h1>
+                <p class="hero-subtitle">
+                    Arquitetura e design de interiores que sussurram exclusividade. Cada projeto, uma obra-prima de luxo contido.
+                </p>
+                <a href="#contact" class="hero-cta">Iniciar Projeto</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- VIDEO CAMADAS SECTION -->
+    <section class="video-camadas" id="video-camadas">
+        <div class="section-container">
+            <div class="camadas-content">
+                <div class="camadas-text">
+                    <h2 class="section-title">A Linguagem Visual do Espaço</h2>
+                    <p class="section-description">
+                        Cada ambiente conta uma história através de camadas de luz, material e intenção. Nosso processo decompõe a complexidade e reconstrói a perfeição.
+                    </p>
+                </div>
+                <div class="camadas-video">
+                    <video class="embedded-video" autoplay muted loop playsinline>
+                        <source src="src/assets/video-camadas.mp4" type="video/mp4">
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE THREE STAGES SECTION -->
+    <section class="stages" id="process">
+        <div class="section-container">
+            <h2 class="section-title-full">Nosso Método</h2>
+            <div class="stages-grid">
+                <div class="stage-card stage-1">
+                    <div class="stage-number">01</div>
+                    <h3>Curatorship</h3>
+                    <p>Compreendemos sua visão através de diálogos profundos, pesquisa de referências e imersão cultural. Curatamos a essência do que seu espaço deve ser.</p>
+                </div>
+                <div class="stage-card stage-2">
+                    <div class="stage-number">02</div>
+                    <h3>Creation</h3>
+                    <p>Transformamos conceitos em protótipos visuais. Cores, texturas, móveis e iluminação são orquestrados em harmonia perfeita.</p>
+                </div>
+                <div class="stage-card stage-3">
+                    <div class="stage-number">03</div>
+                    <h3>Concretization</h3>
+                    <p>Executamos cada detalhe com precisão suíça. Supervisão de canteiro, ajustes finais e entrega de um espaço que transcende expectativas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO GALLERY SECTION -->
+    <section class="portfolio" id="work">
+        <div class="section-container">
+            <h2 class="section-title-full">Portfólio</h2>
+            <p class="section-description-center">
+                Projetos que definem a essência de luxo discreto. Cada imagem, uma respiração de design refinado.
+            </p>
+            
+            <div class="portfolio-grid">
+                <!-- Project 1: Sala (large) -->
+                <article class="portfolio-item portfolio-item-large">
+                    <img src="src/assets/projeto-sala.png" alt="Sala de estar minimalista em tons neutros e ouro">
+                    <div class="portfolio-overlay">
+                        <h3>Sala de Estar</h3>
+                        <p>Minimalismo urbano</p>
+                    </div>
+                </article>
+
+                <!-- Project 2: Quarto (small) -->
+                <article class="portfolio-item portfolio-item-small">
+                    <img src="src/assets/projeto-quarto.png" alt="Quarto suíte com acabamento em madeira e ouro">
+                    <div class="portfolio-overlay">
+                        <h3>Suíte Master</h3>
+                        <p>Refúgio pessoal</p>
+                    </div>
+                </article>
+
+                <!-- Project 3: Cozinha (medium) -->
+                <article class="portfolio-item portfolio-item-medium">
+                    <img src="src/assets/projeto-cozinha.png" alt="Cozinha integrada com ilha central e detalhes em ouro">
+                    <div class="portfolio-overlay">
+                        <h3>Cozinha Social</h3>
+                        <p>Espaço de convivência</p>
+                    </div>
+                </article>
+
+                <!-- Project 4: Banheiro (small) -->
+                <article class="portfolio-item portfolio-item-small">
+                    <img src="src/assets/projeto-banheiro.png" alt="Banheiro spa com acabamento em mármores premium">
+                    <div class="portfolio-overlay">
+                        <h3>Spa Privado</h3>
+                        <p>Wellness luxuoso</p>
+                    </div>
+                </article>
+
+                <!-- Project 5: Biblioteca (medium) -->
+                <article class="portfolio-item portfolio-item-medium">
+                    <img src="src/assets/projeto-biblioteca.png" alt="Biblioteca com prateleiras e iluminação ambient">
+                    <div class="portfolio-overlay">
+                        <h3>Biblioteca</h3>
+                        <p>Conhecimento e estética</p>
+                    </div>
+                </article>
+
+                <!-- Project 6: Sala 2 (small) -->
+                <article class="portfolio-item portfolio-item-small">
+                    <img src="src/assets/projeto-sala-2.png" alt="Sala de estar com painel de madeira e iluminação artística">
+                    <div class="portfolio-overlay">
+                        <h3>Sala de Convívio</h3>
+                        <p>Circulação elegante</p>
+                    </div>
+                </article>
+
+                <!-- Project 7: Terracota (large) -->
+                <article class="portfolio-item portfolio-item-large">
+                    <img src="src/assets/projeto-terracota.png" alt="Espaço com tons terracota, madeira e materiais naturais">
+                    <div class="portfolio-overlay">
+                        <h3>Terra Cotta Living</h3>
+                        <p>Orgânico e acolhedor</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="section-container about-grid">
+            <div class="about-text">
+                <h2 class="section-title">Marina Vasconcelos</h2>
+                <h3 class="about-subtitle">Diretora e Curadora | Studio Aura</h3>
+                <p class="about-paragraph">
+                    Formada em Arquitetura pela FAU-USP com especialização em Design de Interiores em Milão, Marina Vasconcelos é a voz criativa por trás de cada projeto Studio Aura. Seus 15+ anos em design premium consolidam uma prática obsessivamente focada em detalhe e significado.
+                </p>
+                <p class="about-paragraph">
+                    Seu trabalho tem sido apresentado em publicações como Architectural Digest, AD Design, e exibido em mostras de design em São Paulo, Rio e Barcelona. Marina acredita que espaço não é apenas função—é uma conversa entre luz, matéria e alma.
+                </p>
+                <div class="about-ctas">
+                    <a href="#contact" class="cta-link">Agendar Consulta</a>
+                    <a href="https://instagram.com/studioareasp" target="_blank" class="cta-link-secondary">@studioaurasp</a>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="https://picsum.photos/seed/marina-vasconcelos/400/500?random=1" alt="Marina Vasconcelos, Diretora Studio Aura">
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-container">
+            <h2 class="section-title-full">O que Nossos Clientes Dizem</h2>
+            <div class="testimonials-grid">
+                <article class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">
+                            "Marina transformou nosso apartamento vazio em um refúgio que respira sofisticação. Cada escolha foi intencional, cada detalhe sussurra qualidade."
+                        </p>
+                        <div class="testimonial-author">
+                            <strong>Carla Benedetti</strong>
+                            <span>Colecionadora de Arte, São Paulo</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">
+                            "Quando você trabalha com Marina, você está trabalhando com alguém que realmente entende a diferença entre bom design e design que fala à alma."
+                        </p>
+                        <div class="testimonial-author">
+                            <strong>Rafael Montoya</strong>
+                            <span>Desenvolvedor Imobiliário</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">
+                            "O projeto foi uma jornada de descoberta. Marina não apenas criou um espaço bonito—ela criou uma experiência que muda como nos sentimos todos os dias."
+                        </p>
+                        <div class="testimonial-author">
+                            <strong>Alessandra Rossi</strong>
+                            <span>Empresária, Jóias Finas</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="section-container contact-grid">
+            <div class="contact-text">
+                <h2 class="section-title">Vamos Criar Juntos</h2>
+                <p class="contact-description">
+                    Cada projeto Studio Aura começa com uma conversa. Queremos entender sua visão, seus materiais preferidos, a história que seu espaço deve contar.
+                </p>
+                <div class="contact-methods">
+                    <a href="https://wa.me/5511999999999" target="_blank" class="contact-link">
+                        <span class="link-label">WhatsApp</span>
+                        <span class="link-value">+55 11 9 9999-9999</span>
+                    </a>
+                    <a href="mailto:hello@studioareasp.com" class="contact-link">
+                        <span class="link-label">Email</span>
+                        <span class="link-value">hello@studioaurasp.com</span>
+                    </a>
+                    <a href="https://maps.google.com/?q=Studio+Aura,São+Paulo" target="_blank" class="contact-link">
+                        <span class="link-label">Estúdio</span>
+                        <span class="link-value">Vila Madalena, São Paulo</span>
+                    </a>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm" name="contactForm" method="POST" netlify>
+                <div class="form-group">
+                    <label for="name" class="form-label">Nome Completo</label>
+                    <input type="text" id="name" name="name" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" id="email" name="email" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone" class="form-label">Telefone / WhatsApp</label>
+                    <input type="tel" id="phone" name="phone" class="form-input">
+                </div>
+
+                <div class="form-group">
+                    <label for="project" class="form-label">Descreva seu projeto</label>
+                    <textarea id="project" name="project" class="form-textarea" rows="5" required></textarea>
+                </div>
+
+                <div class="form-group form-checkbox">
+                    <input type="checkbox" id="privacy" name="privacy" required>
+                    <label for="privacy">Concordo com a política de privacidade e termos de uso</label>
+                </div>
+
+                <button type="submit" class="form-button">Enviar Consulta</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="section-container footer-content">
+            <div class="footer-section">
+                <h3 class="footer-title">Studio Aura</h3>
+                <p class="footer-description">
+                    Arquitetura e Design de Interiores Premium. Luxury spaces crafted with intention.
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">Navegação</h4>
+                <ul class="footer-links">
+                    <li><a href="#work">Portfólio</a></li>
+                    <li><a href="#process">Processo</a></li>
+                    <li><a href="#about">Sobre</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">Social</h4>
+                <ul class="footer-links">
+                    <li><a href="https://instagram.com/studioareasp" target="_blank">Instagram</a></li>
+                    <li><a href="https://linkedin.com/company/studioareasp" target="_blank">LinkedIn</a></li>
+                    <li><a href="https://pinterest.com/studioareasp" target="_blank">Pinterest</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-subtitle">Contato</h4>
+                <ul class="footer-links">
+                    <li><a href="https://wa.me/5511999999999">WhatsApp</a></li>
+                    <li><a href="mailto:hello@studioaurasp.com">Email</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Studio Aura. Todos os direitos reservados. São Paulo, Brasil.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="src/js/main.js"></script>
+</body>
+</html>
